@@ -514,21 +514,21 @@ Conducted a cybersecurity fundamentals session for ~35 students covering cryptog
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=parth-khera&show_icons=true&theme=github_dark&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=F0F6FC&border_color=30363D&count_private=true&hide_border=false" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=parth-khera&show_icons=true&theme=github_dark&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=F0F6FC&border_color=30363D&count_private=true&hide_border=false&cache_seconds=1800&rank_icon=github" alt="GitHub Stats"/>
 &nbsp;
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parth-khera&layout=compact&theme=github_dark&bg_color=0D1117&title_color=8B5CF6&text_color=F0F6FC&border_color=30363D&langs_count=8&hide_border=false" alt="Top Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parth-khera&layout=compact&theme=github_dark&bg_color=0D1117&title_color=8B5CF6&text_color=F0F6FC&border_color=30363D&langs_count=8&hide_border=false&cache_seconds=1800" alt="Top Languages"/>
 </div>
 
 <br>
 
 <div align="center">
-<img width="65%" src="https://streak-stats.demolab.com/?user=parth-khera&theme=github-dark-blue&background=0D1117&ring=8B5CF6&fire=06B6D4&currStreakLabel=8B5CF6&sideLabels=8B949E&border=30363D&dates=8B949E" alt="GitHub Streak"/>
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com?user=parth-khera&theme=github-dark-blue&background=0D1117&ring=8B5CF6&fire=06B6D4&currStreakLabel=8B5CF6&sideLabels=8B949E&border=30363D&dates=8B949E" alt="GitHub Streak"/>
 </div>
 
 <br>
 
 <div align="center">
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=parth-khera&bg_color=0D1117&color=8B5CF6&line=8B5CF6&point=06B6D4&area=true&area_color=1a0533&hide_border=false&border_color=30363D&title_color=F0F6FC" alt="Activity Graph"/>
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=parth-khera&bg_color=0D1117&color=8B5CF6&line=8B5CF6&point=06B6D4&area=true&area_color=1a0533&hide_border=false&border_color=30363D&title_color=F0F6FC&custom_title=Contribution%20Graph" alt="Activity Graph"/>
 </div>
 
 <br>
