@@ -229,28 +229,7 @@ Status      : Open to Internships & Collaborations
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <h2 align="center">🚀 Featured Projects</h2>
-
-<div align="center">
-<a href="https://github.com/parth-khera/AI-FOR-HEALTHCARE_AASTRA_PARTH_KHERA">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=parth-khera&repo=AI-FOR-HEALTHCARE_AASTRA_PARTH_KHERA&theme=github_dark&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=F0F6FC&border_color=30363D" alt="NeuroScan AI"/>
-</a>
-&nbsp;
-<a href="https://github.com/parth-khera/Medcare-medical-management-system">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=parth-khera&repo=Medcare-medical-management-system&theme=github_dark&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=F0F6FC&border_color=30363D" alt="MedCare"/>
-</a>
-</div>
-
-<div align="center">
-<a href="https://github.com/parth-khera/CRICKET_VISION_INTELL_SYSTEM_GDG">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=parth-khera&repo=CRICKET_VISION_INTELL_SYSTEM_GDG&theme=github_dark&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=F0F6FC&border_color=30363D" alt="STRIKE-IQ"/>
-</a>
-</div>
-
 <br>
-
-<table align="center" width="96%">
-<tr>
-<td width="50%" valign="top">
 
 <h3>01 — NeuroScan AI</h3>
 
@@ -383,10 +362,6 @@ Campus community and attendance management application with QR-based attendance 
 </td>
 </tr>
 </table>
-
-<div align="center">
-<sub>Additional: <a href="https://github.com/parth-khera">Steel-Browser</a> · <a href="https://github.com/parth-khera">CodeHub</a> · <a href="https://github.com/parth-khera">Carvaan Club</a></sub>
-</div>
 
 <br>
 
